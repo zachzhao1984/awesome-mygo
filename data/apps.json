@@ -3678,6 +3678,24 @@
    "pushed": "2026-11-08"
   },
   {
+   "repo": "TooonyChen/finallyshell",
+   "category": "dev",
+   "description": "An SSH client with FinalShell's layout and vertical session tabs, written in Go. No Java runtime; passwords go to the system keychain.",
+   "stars": 348,
+   "license": "NOASSERTION",
+   "homepage": "",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-11-09"
+  },
+  {
    "repo": "hyoban/peek",
    "category": "dev",
    "description": "A native git diff viewer for macOS, with Codex-written commits and code reviews, built in Go with MyGo",

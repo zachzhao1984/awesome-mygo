@@ -11,7 +11,7 @@ WebView page (WKWebView / WebView2 / WebKitGTK) or be drawn entirely as native U
 No Electron, no cgo — the output is a single binary of a few MB, and one command produces the macOS app
 bundle, the Windows installer and Linux packages, with signing, notarization and delta auto-updates.
 
-**233 projects** · **213 desktop apps** (**77** of them ship all three platforms) · **20 libraries & templates**
+**234 projects** · **214 desktop apps** (**78** of them ship all three platforms) · **20 libraries & templates**
 
 _Data collected 2026-10-26. All 226 open-source entries are verified to actually depend on `github.com/egoist/mygo` in `go.mod`; the closed-source app is documented from its official site._
 
@@ -143,6 +143,7 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 🛠 Developer Tools
 
+- [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — An SSH client with FinalShell's layout: server stats, vertical session tabs you can drag to reorder, terminal and remote files in one native window, the Ghostty terminal engine (libghostty-vt) and passwords in the system keychain. No Java runtime. 🍎 🪟 🐧 `348★` · PolyForm Noncommercial
 - [hyoban/peek](https://github.com/hyoban/peek) — A native Git diff viewer: a Changes mode stacking diffs with the history, and a Files mode reading any file as the commit has it; changed files grouped into code, tests, docs and generated files and marked viewed, syntax-highlighted diffs in unified or side-by-side layout, step-through of every change, copy line references or GitHub links, comment from the gutter and copy the comments as an agent prompt, with Codex review findings shown under the lines they concern; several repositories in one window, plus branch switching and PR checkout via the GitHub CLI. 🍎 `55★` · MIT
 - [Binaryify/MyGit](https://github.com/Binaryify/MyGit) — Check your agent's changes, fast. A light, native git client for macOS, Windows and Linux, built with MyGo. 🍎 🪟 🐧 · MIT [Website](https://binaryify.com/mygit/)
 - [younland/apigo](https://github.com/younland/apigo) — A Hoppscotch-shaped API debugger: no frontend toolchain, no WebView — the UI and logic are all Go, one file, fully offline. 🍎 🪟 🐧 · MIT
