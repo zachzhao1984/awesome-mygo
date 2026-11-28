@@ -11,9 +11,9 @@ WebView 页面（WKWebView / WebView2 / WebKitGTK），也可以完全由 Go 代
 没有 Electron、没有 cgo，产物是一个几兆到几十兆的单二进制；一条命令产出 macOS 应用包、
 Windows 安装器与 Linux 包，支持签名、公证与差量自动更新。
 
-**234 个项目** · **214 个桌面应用**（其中 **78 个**提供三端构建） · **20 个组件库与模板**
+**235 个项目** · **215 个桌面应用**（其中 **78 个**提供三端构建） · **20 个组件库与模板**
 
-_数据抓取于 2026-10-26；226 个开源条目均已核验 `go.mod` 实际依赖 `github.com/egoist/mygo`，另附闭源应用取自官网。_
+_2026-10-26 抓取的 226 个开源条目已核验 `go.mod` 依赖 `github.com/egoist/mygo`；后续收录的项目可能使用 MyGo 分支。闭源应用信息取自官网。_
 
 </div>
 
@@ -80,6 +80,7 @@ go tool mygo dev
 
 - [sorrycc/Mayoi](https://github.com/sorrycc/Mayoi) — 小而快的代码编辑器，界面完全由 Go 在 GPU 上绘制，无 WebView、无 Electron，打包后约 18 MB，含 Vim 模式。 🍎 🪟 🐧 `256★` · MIT
 - [mu-zi-lee/Tangentry](https://github.com/mu-zi-lee/Tangentry) — 沿着好奇心继续发现——本地优先的多平台内容聚合、阅读与笔记工具。 🍎 🪟 `146★` · MIT
+- [caelyreth/incipit](https://github.com/caelyreth/incipit) — 基于 Evil MyGo 的本地优先原生写作工作台：支持 Markdown、TeX / Typst 公式、全文搜索、SQLite 笔记本、自动备份和 Markdown / PDF 导出。目前处于早期测试阶段。 🍎 🪟 🐧 `2★` · AGPL-3.0
 - [godwit-email/godwit](https://github.com/godwit-email/godwit) — 开源、可随意拆解改造的 AI 邮件客户端。 🍎 🪟 🐧 · Apache-2.0 [官网](https://godwit.email)
 - [oneo-me/locus](https://github.com/oneo-me/locus) — 本地优先的 Markdown 笔记本：笔记就是普通文件，支持 HTML 画布与只读 MCP。 🍎 🪟 🐧 🕸 · MIT [官网](https://oneo-me.github.io/locus/)
 - [cheetahbyte/thesio](https://github.com/cheetahbyte/thesio) — Typst 的 Obsidian：一个普通 `.typ` 文件夹、Typst 实时预览，外加一个承载笔记、论文与引用的库。 🍎 🪟 🐧 · MIT

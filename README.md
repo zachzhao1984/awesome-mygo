@@ -11,9 +11,9 @@ WebView page (WKWebView / WebView2 / WebKitGTK) or be drawn entirely as native U
 No Electron, no cgo — the output is a single binary of a few MB, and one command produces the macOS app
 bundle, the Windows installer and Linux packages, with signing, notarization and delta auto-updates.
 
-**234 projects** · **214 desktop apps** (**78** of them ship all three platforms) · **20 libraries & templates**
+**235 projects** · **215 desktop apps** (**78** of them ship all three platforms) · **20 libraries & templates**
 
-_Data collected 2026-10-26. All 226 open-source entries are verified to actually depend on `github.com/egoist/mygo` in `go.mod`; the closed-source app is documented from its official site._
+_The 2026-10-26 collection verified 226 open-source entries against `github.com/egoist/mygo` in `go.mod`; later additions may use MyGo forks. The closed-source app is documented from its official site._
 
 </div>
 
@@ -80,6 +80,7 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 - [sorrycc/Mayoi](https://github.com/sorrycc/Mayoi) — A small, fast code editor written in Go, with a native GPU-drawn UI (no webview, no Electron) 🍎 🪟 🐧 `256★` · MIT
 - [mu-zi-lee/Tangentry](https://github.com/mu-zi-lee/Tangentry) — Follow your curiosity — a local-first, multi-platform content aggregation, reading and notes app. 🍎 🪟 `146★` · MIT
+- [caelyreth/incipit](https://github.com/caelyreth/incipit) — A local-first native writing workspace built with Evil MyGo: Markdown, TeX / Typst math, full-text search, SQLite notebooks, automatic backups and Markdown / PDF export. Early alpha. 🍎 🪟 🐧 `2★` · AGPL-3.0
 - [godwit-email/godwit](https://github.com/godwit-email/godwit) — Open-source, hackable AI email client 🍎 🪟 🐧 · Apache-2.0 [Website](https://godwit.email)
 - [oneo-me/locus](https://github.com/oneo-me/locus) — A local-first Markdown notebook for macOS. Notes stay ordinary files you can edit anywhere, with HTML canvases, read-only MCP for Agents, and a built-in terminal. 🍎 🪟 🐧 🕸 · MIT [Website](https://oneo-me.github.io/locus/)
 - [cheetahbyte/thesio](https://github.com/cheetahbyte/thesio) — Obsidian for Typst: a folder of plain `.typ` files, a live preview compiled by Typst, and one vault for notes, papers and citations. 🍎 🪟 🐧 · MIT
