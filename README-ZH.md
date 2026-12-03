@@ -4,7 +4,7 @@
 
 **发现基于 [MyGo](https://github.com/egoist/mygo) 开发的桌面应用与生态工具。**
 
-236 个项目 · 216 个桌面应用 · 20 个组件库与模板
+251 个项目 · 231 个桌面应用 · 20 个组件库与模板
 
 [English](README.md) · 简体中文
 
@@ -45,6 +45,10 @@
 
 ## 🖋 编辑器 · 笔记 · 写作
 
+- [ox0pine/mojian](https://github.com/ox0pine/mojian) — 原生纯文本编辑器，支持分屏、常驻终端、Git 差异和 SSH 项目。 🍎 🪟 🐧
+
+- [Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD) — 受 Arc 启发的原生 Markdown 编辑器，支持本地空间与分屏。 🍎 🪟 🐧 · MIT
+
 - [sorrycc/Mayoi](https://github.com/sorrycc/Mayoi) — 小而快的代码编辑器，界面完全由 Go 在 GPU 上绘制，无 WebView、无 Electron，打包后约 18 MB，含 Vim 模式。 🍎 🪟 🐧 `256★` · MIT
 - [mu-zi-lee/Tangentry](https://github.com/mu-zi-lee/Tangentry) — 沿着好奇心继续发现——本地优先的多平台内容聚合、阅读与笔记工具。 🍎 🪟 `146★` · MIT
 - [caelyreth/incipit](https://github.com/caelyreth/incipit) — 基于 Evil MyGo 的本地优先原生写作工作台：支持 Markdown、TeX / Typst 公式、全文搜索、SQLite 笔记本、自动备份和 Markdown / PDF 导出。目前处于早期测试阶段。 🍎 🪟 🐧 `2★` · AGPL-3.0
@@ -65,6 +69,10 @@
 <a id="ai-agent-llm-客户端"></a>
 
 ## 🤖 AI · Agent · LLM 客户端
+
+- [hehehai/VoxtMini](https://github.com/hehehai/VoxtMini) — macOS 本地模型语音输入工具，支持转写、翻译和改写。 🍎
+
+- [DIYgod/pinky](https://github.com/DIYgod/pinky) — 让 AI Agent 通过 MCP 操作 iPhone 或 Android，并由人监督。 🍎 🪟 🐧 · Apache-2.0
 
 - [nexmoe/DayBee](https://github.com/nexmoe/DayBee) — 托盘常驻的麦克风桌面录音应用：长时间录制、自动分段存档、Silero VAD 语音检测，支持 Apple SpeechAnalyzer 与 sherpa-onnx 本地模型实时转写，附带搜索转写记录的 MCP 服务。 🍎 🪟 🕸 `426★` [官网](https://daybee.co)
 - [Licoy/Quosparr](https://github.com/Licoy/Quosparr) — 菜单栏 / 托盘额度管家，统一查看 Codex、Claude Code、Grok 的额度、重置、API 等价成本与本机会话，支持多账号与中转切换。 🍎 🪟 🐧 `300★` · AGPL-3.0 [官网](https://quosparr.com)
@@ -115,6 +123,10 @@
 
 ## 🛠 开发者工具
 
+- [smallnest/hyla](https://github.com/smallnest/hyla) — 面向编程 Agent 的终端，支持持久会话和分屏状态提示。 🍎 🪟 🐧
+
+- [FleetingEcho/TanGit](https://github.com/FleetingEcho/TanGit) — 基于 Lazygit 引擎的原生 Git 客户端，支持差异对比、提交图与编辑器。 🍎 🪟 🐧
+
 - [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — FinalShell 布局的 SSH 客户端：服务器监控、可拖拽排序的纵向会话标签、终端与远程文件同窗，终端引擎用 Ghostty 的 libghostty-vt，密码进系统钥匙串，无需 Java 运行时。 🍎 🪟 🐧 `348★` · PolyForm 非商用
 - [hyoban/peek](https://github.com/hyoban/peek) — 原生 Git diff 查看器：Changes 模式并排看改动与历史，Files 模式读某个提交下的任意文件；改动按代码/测试/文档/锁文件分组并标记已读，语法高亮、单栏或并排、逐变更跳转；可选中行号复制引用或 GitHub 链接，从行号槽写评论并一键导出成发给 Agent 的提示词，Codex 评审结论直接标在对应行下；多仓库同窗口切换，并可用 GitHub CLI 切分支或检出 PR。 🍎 `55★` · MIT
 - [Binaryify/MyGit](https://github.com/Binaryify/MyGit) — 轻量原生 Git 客户端，专注快速检查 AI Agent 对仓库做了哪些改动，三端可用。 🍎 🪟 🐧 · MIT [官网](https://binaryify.com/mygit/)
@@ -154,6 +166,10 @@
 <a id="网络-代理-远程"></a>
 
 ## 🌐 网络 · 代理 · 远程
+
+- [Souitou-iop/MyGO-Clash](https://github.com/Souitou-iop/MyGO-Clash) — mihomo 代理客户端，支持 Tailscale 与加密 WebDAV 同步。 🍎 🪟 🐧
+
+- [idy/tailsplit](https://github.com/idy/tailsplit) — 通过 sing-box 规则将指定流量路由至 Tailscale 出口节点。 🍎 🪟 🕸
 
 - [AstraFoundry/KumoApp](https://github.com/AstraFoundry/KumoApp) — Mihomo (Clash.Meta) 内核的 macOS 客户端：Go + MyGo 外壳、React 界面，附带对 Agent 友好的 CLI。 🍎 🕸 `295★` · AGPL-3.0 [官网](https://usekumo.app)
 - [21stware/bowel](https://github.com/21stware/bowel) — 原生 mihomo 客户端：按用途分流、手动或按速度选出口节点、逐连接检视路由，支持 TUN 与网关模式，六套皮肤，另带 MCP 服务让 Claude Code 读取状态、排查连接。 🍎 `240★` · PolyForm 非商用 [官网](https://21stware.github.io/bowel/)
@@ -209,6 +225,12 @@
 
 ## 🎵 媒体 · 播放器 · 下载
 
+- [he-music/HE-Music](https://github.com/he-music/HE-Music) — 音乐播放器，支持本地曲库、桌面歌词与标签编辑。 🍎 🪟 🐧 🕸
+
+- [vicnoah/mygo-cloudmusic](https://github.com/vicnoah/mygo-cloudmusic) — 私有云音乐桌面客户端，支持 Navidrome、Jellyfin 等服务。 🍎 🪟 🐧
+
+- [margbug01/MySpotify](https://github.com/margbug01/MySpotify) — 非官方 Spotify 原生客户端，支持同步歌词、MV 和播客。 🍎 🪟 · AGPL-3.0
+
 - [elianiva/meiro](https://github.com/elianiva/meiro) — 轻量级 YouTube Music 桌面播放器：界面原生而非浏览器套壳，内存占用约 100 MB，不加载 YouTube Music 网页即可播放，支持 Last.fm 记录、同步歌词与随歌曲变化的配色。 🍎 🪟 🐧 `268★` · GPL-3.0
 - [fzn0x/mixmusic](https://github.com/fzn0x/mixmusic) — Spotify 与 YouTube Music 合一的跨平台播放器：一次搜索、一个队列、混合歌单、同步歌词与均衡器。 🍎 🪟 🐧 `110★` · MIT [官网](https://fzn0x.github.io/mixmusic/)
 - [vst93/bili-fm](https://github.com/vst93/bili-fm) — 用音频「听」B 站节目，可当音乐播放器或学习工具，Go + MyGo 原生开发，三端可用。 🍎 🪟 🐧 `74★` · Apache-2.0
@@ -238,6 +260,10 @@
 <a id="效率-菜单栏-启动器"></a>
 
 ## ⚡ 效率 · 菜单栏 · 启动器
+
+- [doyuli/sotto](https://github.com/doyuli/sotto) — Windows 划词与截图翻译工具，支持离线 OCR。 🪟
+
+- [Heiamer/DotIsle](https://github.com/Heiamer/DotIsle) — Windows 桌面灵动岛，提供音乐控制、专注计时、待办和通知。 🪟
 
 - [henryyu333/shelf](https://github.com/henryyu333/shelf) — macOS 原生效率货架：剪贴板历史、截图、拖放暂存，全部用 Go 写成。 🍎 `51★` · MIT
 - [egoist/uma](https://github.com/egoist/uma) — Umami.is 网站统计的 macOS 菜单栏原生客户端。 🍎 🪟 🐧 `41★`
@@ -270,6 +296,10 @@
 <a id="系统-监控-硬件"></a>
 
 ## 📊 系统 · 监控 · 硬件
+
+- [Bush2021/pitstop](https://github.com/Bush2021/pitstop) — 配置 Chrome++ Next，并管理 Windows 便携版 Chrome。 🪟
+
+- [bitxeno/atvloadly](https://github.com/bitxeno/atvloadly) — 向 Apple TV 侧载 IPA 应用，并自动刷新。 🍎 🪟 🕸 · AGPL-3.0
 
 - [Binaryify/MonitorBar](https://github.com/Binaryify/MonitorBar) — macOS 菜单栏 / Windows 托盘的显示器管理工具：不依赖 DDC/CI，可通过澎湃 OS 局域网接口切换输入源、调音量。 🍎 🪟 `162★` · MIT
 - [xbenduan/vitals](https://github.com/xbenduan/vitals) — 只做一件事的 macOS 系统状态小面板，主打体验而非功能堆叠。 🍎

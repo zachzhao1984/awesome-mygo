@@ -4,7 +4,7 @@
 
 **Discover desktop apps and tools built with [MyGo](https://github.com/egoist/mygo).**
 
-236 projects · 216 desktop apps · 20 libraries & templates
+251 projects · 231 desktop apps · 20 libraries & templates
 
 English · [简体中文](README-ZH.md)
 
@@ -45,6 +45,10 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## ✍️ Editors · Notes · Writing
 
+- [ox0pine/mojian](https://github.com/ox0pine/mojian) — A native plain-text editor with split panes, persistent terminals, Git diffs and SSH projects. 🍎 🪟 🐧
+
+- [Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD) — An Arc-inspired native Markdown editor with local spaces and split views. 🍎 🪟 🐧 · MIT
+
 - [sorrycc/Mayoi](https://github.com/sorrycc/Mayoi) — A small, fast code editor written in Go, with a native GPU-drawn UI (no webview, no Electron) 🍎 🪟 🐧 `256★` · MIT
 - [mu-zi-lee/Tangentry](https://github.com/mu-zi-lee/Tangentry) — Follow your curiosity — a local-first, multi-platform content aggregation, reading and notes app. 🍎 🪟 `146★` · MIT
 - [caelyreth/incipit](https://github.com/caelyreth/incipit) — A local-first native writing workspace built with Evil MyGo: Markdown, TeX / Typst math, full-text search, SQLite notebooks, automatic backups and Markdown / PDF export. Early alpha. 🍎 🪟 🐧 `2★` · AGPL-3.0
@@ -65,6 +69,10 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 <a id="ai-agents-llm-clients"></a>
 
 ## 🤖 AI · Agents · LLM Clients
+
+- [hehehai/VoxtMini](https://github.com/hehehai/VoxtMini) — Local-model voice input for macOS, with transcription, translation and rewriting. 🍎
+
+- [DIYgod/pinky](https://github.com/DIYgod/pinky) — Let AI agents operate iPhone or Android devices via MCP, with human oversight. 🍎 🪟 🐧 · Apache-2.0
 
 - [nexmoe/DayBee](https://github.com/nexmoe/DayBee) — Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts. 🍎 🪟 🕸 `426★` [Website](https://daybee.co)
 - [Licoy/Quosparr](https://github.com/Licoy/Quosparr) — A menu-bar/tray app tracking Codex, Claude Code and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and relay switching. 🍎 🪟 🐧 `300★` · AGPL-3.0 [Website](https://quosparr.com)
@@ -115,6 +123,10 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 🛠 Developer Tools
 
+- [smallnest/hyla](https://github.com/smallnest/hyla) — A terminal for coding agents with persistent sessions and pane status indicators. 🍎 🪟 🐧
+
+- [FleetingEcho/TanGit](https://github.com/FleetingEcho/TanGit) — A native Git desktop app powered by the Lazygit engine, with diffs, commit graph and editor. 🍎 🪟 🐧
+
 - [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — An SSH client with FinalShell's layout: server stats, vertical session tabs you can drag to reorder, terminal and remote files in one native window, the Ghostty terminal engine (libghostty-vt) and passwords in the system keychain. No Java runtime. 🍎 🪟 🐧 `348★` · PolyForm Noncommercial
 - [hyoban/peek](https://github.com/hyoban/peek) — A native Git diff viewer: a Changes mode stacking diffs with the history, and a Files mode reading any file as the commit has it; changed files grouped into code, tests, docs and generated files and marked viewed, syntax-highlighted diffs in unified or side-by-side layout, step-through of every change, copy line references or GitHub links, comment from the gutter and copy the comments as an agent prompt, with Codex review findings shown under the lines they concern; several repositories in one window, plus branch switching and PR checkout via the GitHub CLI. 🍎 `55★` · MIT
 - [Binaryify/MyGit](https://github.com/Binaryify/MyGit) — Check your agent's changes, fast. A light, native git client for macOS, Windows and Linux, built with MyGo. 🍎 🪟 🐧 · MIT [Website](https://binaryify.com/mygit/)
@@ -154,6 +166,10 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 <a id="network-proxy-remote"></a>
 
 ## 🌐 Network · Proxy · Remote
+
+- [Souitou-iop/MyGO-Clash](https://github.com/Souitou-iop/MyGO-Clash) — A mihomo proxy client with Tailscale and encrypted WebDAV sync. 🍎 🪟 🐧
+
+- [idy/tailsplit](https://github.com/idy/tailsplit) — Route selected traffic through a Tailscale exit node using sing-box rules. 🍎 🪟 🕸
 
 - [AstraFoundry/KumoApp](https://github.com/AstraFoundry/KumoApp) — A calm, native macOS client for the Mihomo proxy core, built with SwiftUI and a shared agent-friendly CLI. 🍎 🕸 `295★` · AGPL-3.0 [Website](https://usekumo.app)
 - [21stware/bowel](https://github.com/21stware/bowel) — A native mihomo client for macOS: route traffic by purpose, pick exit nodes manually or by speed, inspect per-connection routing, TUN and gateway mode, six skins, plus an MCP server for Claude Code to read status and troubleshoot. 🍎 `240★` · PolyForm Noncommercial [Website](https://21stware.github.io/bowel/)
@@ -209,6 +225,12 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 🎵 Media · Players · Download
 
+- [he-music/HE-Music](https://github.com/he-music/HE-Music) — A music player with local libraries, desktop lyrics and tag editing. 🍎 🪟 🐧 🕸
+
+- [vicnoah/mygo-cloudmusic](https://github.com/vicnoah/mygo-cloudmusic) — A desktop client for private music libraries including Navidrome and Jellyfin. 🍎 🪟 🐧
+
+- [margbug01/MySpotify](https://github.com/margbug01/MySpotify) — An unofficial native Spotify client with synced lyrics, music videos and podcasts. 🍎 🪟 · AGPL-3.0
+
 - [elianiva/meiro](https://github.com/elianiva/meiro) — A lightweight desktop player for YouTube Music with a native interface instead of a browser one — about 100 MB of memory, playing without loading the YouTube Music web page, with Last.fm scrobbling, synced lyrics and colors that match each song. 🍎 🪟 🐧 `268★` · GPL-3.0
 - [fzn0x/mixmusic](https://github.com/fzn0x/mixmusic) — MixMusic: Spotify and YouTube Music in one player. Open-source desktop music player for macOS, Windows & Linux: one search, one queue, mixed playlists, synced lyrics, and equalizer with community them 🍎 🪟 🐧 `110★` · MIT [Website](https://fzn0x.github.io/mixmusic/)
 - [vst93/bili-fm](https://github.com/vst93/bili-fm) — Listen to Bilibili as audio — a player or study tool built natively in Go + mygo for Windows, macOS and Linux. 🍎 🪟 🐧 `74★` · Apache-2.0
@@ -238,6 +260,10 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 <a id="productivity-menu-bar-launchers"></a>
 
 ## ⚡ Productivity · Menu Bar · Launchers
+
+- [doyuli/sotto](https://github.com/doyuli/sotto) — A Windows selection and screenshot translator with offline OCR. 🪟
+
+- [Heiamer/DotIsle](https://github.com/Heiamer/DotIsle) — A Windows desktop island for music controls, focus timers, tasks and notifications. 🪟
 
 - [henryyu333/shelf](https://github.com/henryyu333/shelf) — A native macOS app built entirely in Go with the MyGo framework 🍎 `51★` · MIT
 - [egoist/uma](https://github.com/egoist/uma) — A native menubar app for Umami.is 🍎 🪟 🐧 `41★`
@@ -270,6 +296,10 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 <a id="system-monitoring-hardware"></a>
 
 ## 📊 System · Monitoring · Hardware
+
+- [Bush2021/pitstop](https://github.com/Bush2021/pitstop) — Configure Chrome++ Next and manage portable Chrome installations on Windows. 🪟
+
+- [bitxeno/atvloadly](https://github.com/bitxeno/atvloadly) — Sideload IPA apps to Apple TV and refresh them automatically. 🍎 🪟 🕸 · AGPL-3.0
 
 - [Binaryify/MonitorBar](https://github.com/Binaryify/MonitorBar) — Monitor management from the macOS menu bar / Windows tray: switches inputs and adjusts volume over the Xiaomi HyperOS LAN API, no DDC/CI needed. 🍎 🪟 `162★` · MIT
 - [xbenduan/vitals](https://github.com/xbenduan/vitals) — A tiny macOS app that does exactly one thing well. 🍎
