@@ -232,6 +232,7 @@
 - [margbug01/MySpotify](https://github.com/margbug01/MySpotify) — 非官方 Spotify 原生客户端，支持同步歌词、MV 和播客。 🍎 🪟 · AGPL-3.0
 
 - [elianiva/meiro](https://github.com/elianiva/meiro) — 轻量级 YouTube Music 桌面播放器：界面原生而非浏览器套壳，内存占用约 100 MB，不加载 YouTube Music 网页即可播放，支持 Last.fm 记录、同步歌词与随歌曲变化的配色。 🍎 🪟 🐧 `268★` · GPL-3.0
+- [zcyoung2000/MyGuo](https://github.com/zcyoung2000/MyGuo) — 红果短剧桌面客户端：推荐、搜索、榜单、选集播放、弹幕评论与本地收藏、历史、预约。纯 Go 原生 UI，无 WebView。 🍎 🪟 `1★`
 - [fzn0x/mixmusic](https://github.com/fzn0x/mixmusic) — Spotify 与 YouTube Music 合一的跨平台播放器：一次搜索、一个队列、混合歌单、同步歌词与均衡器。 🍎 🪟 🐧 `110★` · MIT [官网](https://fzn0x.github.io/mixmusic/)
 - [vst93/bili-fm](https://github.com/vst93/bili-fm) — 用音频「听」B 站节目，可当音乐播放器或学习工具，Go + MyGo 原生开发，三端可用。 🍎 🪟 🐧 `74★` · Apache-2.0
 - [missuo/motrix-mygo](https://github.com/missuo/motrix-mygo) — Motrix 的 MyGo 原生重写，继续驱动 aria2 下载引擎，无 Electron、无 WebView。 🍎 🪟 `55★`

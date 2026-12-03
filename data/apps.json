@@ -3812,6 +3812,23 @@
     "native"
    ],
    "pushed": "2026-11-06"
+  },
+  {
+   "category": "media",
+   "description": "A native desktop client for the Hongguo short-drama platform: recommendations, search and rankings, episode playback with danmaku and comments, and a local library of favorites, history and reservations. Pure Go, no WebView.",
+   "homepage": "",
+   "license": null,
+   "platform_evidence": "release",
+   "platforms": [
+    "macOS",
+    "Windows"
+   ],
+   "pushed": "2026-11-29",
+   "repo": "zcyoung2000/MyGuo",
+   "stars": 1,
+   "ui_mode": [
+    "native"
+   ]
   }
  ],
  "closed_source": [
