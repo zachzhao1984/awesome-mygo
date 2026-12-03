@@ -2,59 +2,23 @@
 
 # Awesome MyGo
 
-**用 [MyGo](https://github.com/egoist/mygo) 框架开发的跨平台桌面应用大全**
+**发现基于 [MyGo](https://github.com/egoist/mygo) 开发的桌面应用与生态工具。**
+
+235 个项目 · 215 个桌面应用 · 20 个组件库与模板
 
 [English](README.md) · 简体中文
 
-MyGo 是 [egoist](https://github.com/egoist) 出品的纯 Go 桌面应用框架：同一扇窗口可以挂系统
-WebView 页面（WKWebView / WebView2 / WebKitGTK），也可以完全由 Go 代码在 GPU 上自绘原生 UI。
-没有 Electron、没有 cgo，产物是一个几兆到几十兆的单二进制；一条命令产出 macOS 应用包、
-Windows 安装器与 Linux 包，支持签名、公证与差量自动更新。
-
-**235 个项目** · **215 个桌面应用**（其中 **78 个**提供三端构建） · **20 个组件库与模板**
-
-_2026-10-26 抓取的 226 个开源条目已核验 `go.mod` 依赖 `github.com/egoist/mygo`；后续收录的项目可能使用 MyGo 分支。闭源应用信息取自官网。_
-
 </div>
 
-## 目录
+## 探索分类
 
-- [快速上手](#快速上手)
-- [作者的开源应用](#作者的开源应用)
-- [作者的闭源应用](#作者的闭源应用)
-- [桌面应用](#桌面应用)
-  - [🖋 编辑器 · 笔记 · 写作](#编辑器-笔记-写作)
-  - [🤖 AI · Agent · LLM 客户端](#ai-agent-llm-客户端)
-  - [🛠 开发者工具](#开发者工具)
-  - [🌐 网络 · 代理 · 远程](#网络-代理-远程)
-  - [🗂 存储 · 文件 · 同步](#存储-文件-同步)
-  - [🎵 媒体 · 播放器 · 下载](#媒体-播放器-下载)
-  - [⚡ 效率 · 菜单栏 · 启动器](#效率-菜单栏-启动器)
-  - [📊 系统 · 监控 · 硬件](#系统-监控-硬件)
-  - [🎮 游戏 · 娱乐 · 其他](#游戏-娱乐-其他)
-- [组件库 · 模板 · 框架周边](#组件库-模板-框架周边)
-- [图例](#图例)
-- [贡献指南](#贡献指南)
+✍️ [编辑器与笔记](#编辑器-笔记-写作) · 🤖 [AI 与 Agent](#ai-agent-llm-客户端) · 🛠 [开发工具](#开发者工具) · 🌐 [网络与远程](#网络-代理-远程) · 🗂 [文件与同步](#存储-文件-同步)
 
-## 快速上手
+🎵 [媒体](#媒体-播放器-下载) · ⚡ [效率工具](#效率-菜单栏-启动器) · 📊 [系统工具](#系统-监控-硬件) · 🎮 [游戏与娱乐](#游戏-娱乐-其他) · 🧩 [组件库与模板](#组件库-模板-框架周边)
 
-带 Web 前端的 MyGo 应用（需要 Go 1.27.3+ 与 Bun）：
+[框架作者的应用](#作者的开源应用) · [快速上手](#快速上手) · [图例](#图例) · [贡献指南](#贡献指南)
 
-```sh
-bunx mygo-cli init my-app      # 或 npx mygo-cli init my-app
-cd my-app
-bun run dev
-```
-
-纯 Go 原生 UI 应用只需要 Go：
-
-```sh
-go run github.com/egoist/mygo/cmd/mygo@latest init -template native my-app
-cd my-app
-go tool mygo dev
-```
-
-完整文档见 [egoist/mygo/docs](https://github.com/egoist/mygo/blob/main/docs/README.md)，官网 [mygo.egoist.dev](https://mygo.egoist.dev)。
+> 🍎 macOS · 🪟 Windows · 🐧 Linux · 🕸 WebView · ❓ 平台未确认。详情见[图例](#图例)。
 
 ## 作者的开源应用
 
@@ -76,6 +40,8 @@ go tool mygo dev
 
 应用按用途分类；同一分类内先按 star 数、再按名称排序。标记 🕸 的条目明确使用了 MyGo 的 WebView 模式（Go 后端 + Web 前端），未标记的条目大多为纯 Go 原生 UI。
 
+<a id="编辑器-笔记-写作"></a>
+
 ## 🖋 编辑器 · 笔记 · 写作
 
 - [sorrycc/Mayoi](https://github.com/sorrycc/Mayoi) — 小而快的代码编辑器，界面完全由 Go 在 GPU 上绘制，无 WebView、无 Electron，打包后约 18 MB，含 Vim 模式。 🍎 🪟 🐧 `256★` · MIT
@@ -94,6 +60,8 @@ go tool mygo dev
 - [LZD121/my-gotion](https://github.com/LZD121/my-gotion) — 纯本地优先的 Notion 克隆：块级文档 + 多维表格，JSON 文件是唯一数据源，WebDAV / GitHub 增量同步。 🍎 🪟 🐧 · MIT
 - [yangflow/oriel](https://github.com/yangflow/oriel) — RSS / RSSHub 个人混合时间线阅读器：纯 Go 原生 UI，桌面应用与无头服务端是同一个程序。 🍎 🪟 🐧 · MIT
 
+
+<a id="ai-agent-llm-客户端"></a>
 
 ## 🤖 AI · Agent · LLM 客户端
 
@@ -142,6 +110,8 @@ go tool mygo dev
 - [skeleton1231/zcode-my-go](https://github.com/skeleton1231/zcode-my-go) — 开源桌面编码 Agent：纯 Go 原生 UI，多模型提供方。 🪟 🐧 · MIT
 
 
+<a id="开发者工具"></a>
+
 ## 🛠 开发者工具
 
 - [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — FinalShell 布局的 SSH 客户端：服务器监控、可拖拽排序的纵向会话标签、终端与远程文件同窗，终端引擎用 Ghostty 的 libghostty-vt，密码进系统钥匙串，无需 Java 运行时。 🍎 🪟 🐧 `348★` · PolyForm 非商用
@@ -180,6 +150,8 @@ go tool mygo dev
 - [gantrol/YouRun](https://github.com/gantrol/YouRun) — 在一个桌面应用或 CLI 里统一管理本地项目命令。 🍎 🪟 🕸 · Apache-2.0 [官网](https://apps.microsoft.com/store/detail/9MWXXGC8H67D?cid=DevShareMCLPCS)
 
 
+<a id="网络-代理-远程"></a>
+
 ## 🌐 网络 · 代理 · 远程
 
 - [AstraFoundry/KumoApp](https://github.com/AstraFoundry/KumoApp) — Mihomo (Clash.Meta) 内核的 macOS 客户端：Go + MyGo 外壳、React 界面，附带对 Agent 友好的 CLI。 🍎 🕸 `295★` · AGPL-3.0 [官网](https://usekumo.app)
@@ -201,6 +173,8 @@ go tool mygo dev
 - [jnnbimo/RayDock](https://github.com/jnnbimo/RayDock) — Windows Xray 客户端：原生玻璃界面、TUN、代理链与专用端口。 🪟 · MIT
 - [logdns/Win-XinAi-De-Tools](https://github.com/logdns/Win-XinAi-De-Tools) — 原生 Windows 网络工具箱：防火墙、网络配置、SMB、WSL 与临时 HTTP 服务，中英文、深浅色主题。 🪟 · MIT
 
+
+<a id="存储-文件-同步"></a>
 
 ## 🗂 存储 · 文件 · 同步
 
@@ -230,6 +204,8 @@ go tool mygo dev
 - [mcxen/WinExplorer](https://github.com/mcxen/WinExplorer) — 对齐 Windows 11 资源管理器观感的纯原生文件管理器：图标与缩略图全部由 Go 在 GPU 上自绘。 🍎 🪟 🐧
 
 
+<a id="媒体-播放器-下载"></a>
+
 ## 🎵 媒体 · 播放器 · 下载
 
 - [elianiva/meiro](https://github.com/elianiva/meiro) — 轻量级 YouTube Music 桌面播放器：界面原生而非浏览器套壳，内存占用约 100 MB，不加载 YouTube Music 网页即可播放，支持 Last.fm 记录、同步歌词与随歌曲变化的配色。 🍎 🪟 🐧 `268★` · GPL-3.0
@@ -257,6 +233,8 @@ go tool mygo dev
 - [Alpenl/wallpaper](https://github.com/Alpenl/wallpaper) — 跨平台动态壁纸 MVP：macOS 原生转码与规则管理，Linux 走 mpv + X11 兼容路线。 🍎 🪟 🐧
 - [xlanstar/yt-music-player](https://github.com/xlanstar/yt-music-player) — 跨平台的 YouTube Music 轻量桌面播放器：纯 Go + MyGo 原生 GPU 自绘 UI、无 WebView，支持后台常驻播放与 ytm 终端控制。 🍎 🪟 🐧 · MIT
 
+
+<a id="效率-菜单栏-启动器"></a>
 
 ## ⚡ 效率 · 菜单栏 · 启动器
 
@@ -288,6 +266,8 @@ go tool mygo dev
 - [m3hu1/tuck](https://github.com/m3hu1/tuck) — 3.8 MB 的 macOS 菜单栏待办与 Markdown 笔记，快且省资源。 🍎
 
 
+<a id="系统-监控-硬件"></a>
+
 ## 📊 系统 · 监控 · 硬件
 
 - [Binaryify/MonitorBar](https://github.com/Binaryify/MonitorBar) — macOS 菜单栏 / Windows 托盘的显示器管理工具：不依赖 DDC/CI，可通过澎湃 OS 局域网接口切换输入源、调音量。 🍎 🪟 `162★` · MIT
@@ -305,6 +285,8 @@ go tool mygo dev
 - [17130239-coder/Pulse](https://github.com/17130239-coder/Pulse) — macOS 原生系统与硬件活动监视器：Go + MyGo，经 Metal 直接 GPU 绘制，无 CGO、无 WebView。 🍎
 - [lesenelir/stock-float-mygo-native](https://github.com/lesenelir/stock-float-mygo-native) — 常驻最前层的 macOS 实时股价浮窗：纯 Go + MyGo 原生 UI，无 WebView。 🍎 · MIT
 
+
+<a id="游戏-娱乐-其他"></a>
 
 ## 🎮 游戏 · 娱乐 · 其他
 
@@ -345,7 +327,31 @@ go tool mygo dev
 - [Cyenoch/mygoui](https://github.com/Cyenoch/mygoui) — MyGo 原生 UI 的 shadcn 风格 Go 组件库。 🍎 🪟 🐧 · MIT
 - [ydongy/template-mygo-app](https://github.com/ydongy/template-mygo-app) — 纯 Go 原生桌面应用模板：初始化、本地化、测试与打包齐全。 🍎 🪟 🐧 · MIT
 
+## 快速上手
+
+MyGo 是 [egoist](https://github.com/egoist) 开发的纯 Go 桌面框架，支持 GPU 自绘原生界面和系统 WebView，可打包 macOS、Windows 与 Linux 应用。
+
+带 Web 前端的 MyGo 应用（需要 Go 1.27.3+ 与 Bun）：
+
+```sh
+bunx mygo-cli init my-app      # 或 npx mygo-cli init my-app
+cd my-app
+bun run dev
+```
+
+纯 Go 原生 UI 应用只需要 Go：
+
+```sh
+go run github.com/egoist/mygo/cmd/mygo@latest init -template native my-app
+cd my-app
+go tool mygo dev
+```
+
+完整文档见 [egoist/mygo/docs](https://github.com/egoist/mygo/blob/main/docs/README.md)，官网 [mygo.egoist.dev](https://mygo.egoist.dev)。
+
 ## 图例
+
+_2026-10-26 抓取的 226 个开源条目已核验 `go.mod` 依赖 `github.com/egoist/mygo`；后续收录的项目可能使用 MyGo 分支。闭源应用信息取自官网。_
 
 | 标记 | 含义 |
 | --- | --- |
@@ -360,7 +366,7 @@ go tool mygo dev
 
 ## 贡献指南
 
-- 新增条目请保证仓库的 `go.mod` 真的依赖 `github.com/egoist/mygo`（或以 `tool` 形式引用 `github.com/egoist/mygo/cmd/mygo`）；fork 与镜像不单列。
+- 新增应用须在 `go.mod` 中依赖 MyGo 或其框架分支（包括以 `tool` 形式引用 CLI）；已收录应用的 fork 与镜像不单列。
 - 闭源应用需为框架作者或官方认可的项目，并注明官网来源。
 - 一行描述说清「它是什么」，尽量给出对标的知名工具，而不是罗列技术栈。
 - 平台标记按 Releases 产物或 README 的官方声明填写；仅支持单平台的应用同样欢迎收录。

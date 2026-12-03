@@ -2,59 +2,23 @@
 
 # Awesome MyGo
 
-**A curated list of cross-platform desktop apps built with the [MyGo](https://github.com/egoist/mygo) framework**
+**Discover desktop apps and tools built with [MyGo](https://github.com/egoist/mygo).**
 
-[English](README.md) · [简体中文](README-ZH.md)
+235 projects · 215 desktop apps · 20 libraries & templates
 
-MyGo is a pure-Go desktop framework by [egoist](https://github.com/egoist): one window can host a system
-WebView page (WKWebView / WebView2 / WebKitGTK) or be drawn entirely as native UI by Go code on the GPU.
-No Electron, no cgo — the output is a single binary of a few MB, and one command produces the macOS app
-bundle, the Windows installer and Linux packages, with signing, notarization and delta auto-updates.
-
-**235 projects** · **215 desktop apps** (**78** of them ship all three platforms) · **20 libraries & templates**
-
-_The 2026-10-26 collection verified 226 open-source entries against `github.com/egoist/mygo` in `go.mod`; later additions may use MyGo forks. The closed-source app is documented from its official site._
+English · [简体中文](README-ZH.md)
 
 </div>
 
-## Contents
+## Explore
 
-- [Getting Started](#getting-started)
-- [Open-source Apps by the Author](#open-source-apps-by-the-author)
-- [Closed-source Apps by the Author](#closed-source-apps-by-the-author)
-- [Desktop Apps](#desktop-apps)
-  - [✍️ Editors · Notes · Writing](#editors-notes-writing)
-  - [🤖 AI · Agents · LLM Clients](#ai-agents-llm-clients)
-  - [🛠 Developer Tools](#developer-tools)
-  - [🌐 Network · Proxy · Remote](#network-proxy-remote)
-  - [🗂 Storage · Files · Sync](#storage-files-sync)
-  - [🎵 Media · Players · Download](#media-players-download)
-  - [⚡ Productivity · Menu Bar · Launchers](#productivity-menu-bar-launchers)
-  - [📊 System · Monitoring · Hardware](#system-monitoring-hardware)
-  - [🎮 Games · Fun](#games-fun)
-- [Component Libraries · Templates · Framework Add-ons](#component-libraries-templates-framework-add-ons)
-- [Legend](#legend)
-- [Contributing](#contributing)
+✍️ [Editors & notes](#editors-notes-writing) · 🤖 [AI & agents](#ai-agents-llm-clients) · 🛠 [Developer tools](#developer-tools) · 🌐 [Network & remote](#network-proxy-remote) · 🗂 [Files & sync](#storage-files-sync)
 
-## Getting Started
+🎵 [Media](#media-players-download) · ⚡ [Productivity](#productivity-menu-bar-launchers) · 📊 [System](#system-monitoring-hardware) · 🎮 [Games & fun](#games-fun) · 🧩 [Libraries & templates](#component-libraries-templates-framework-add-ons)
 
-A MyGo app with a web frontend (requires Go 1.27.3+ and Bun):
+[Apps by the framework author](#open-source-apps-by-the-author) · [Getting started](#getting-started) · [Legend](#legend) · [Contributing](#contributing)
 
-```sh
-bunx mygo-cli init my-app      # or: npx mygo-cli init my-app
-cd my-app
-bun run dev
-```
-
-A pure-Go native-UI app needs only Go:
-
-```sh
-go run github.com/egoist/mygo/cmd/mygo@latest init -template native my-app
-cd my-app
-go tool mygo dev
-```
-
-Full docs at [egoist/mygo/docs](https://github.com/egoist/mygo/blob/main/docs/README.md); website [mygo.egoist.dev](https://mygo.egoist.dev).
+> 🍎 macOS · 🪟 Windows · 🐧 Linux · 🕸 WebView · ❓ platform not confirmed. See the [legend](#legend) for details.
 
 ## Open-source Apps by the Author
 
@@ -76,6 +40,8 @@ Full docs at [egoist/mygo/docs](https://github.com/egoist/mygo/blob/main/docs/RE
 
 Grouped by purpose; within a group, sorted by stars then name. Entries marked 🕸 explicitly use MyGo's WebView mode (Go backend + web frontend); unmarked entries are mostly pure-Go native UI.
 
+<a id="editors-notes-writing"></a>
+
 ## ✍️ Editors · Notes · Writing
 
 - [sorrycc/Mayoi](https://github.com/sorrycc/Mayoi) — A small, fast code editor written in Go, with a native GPU-drawn UI (no webview, no Electron) 🍎 🪟 🐧 `256★` · MIT
@@ -94,6 +60,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [LZD121/my-gotion](https://github.com/LZD121/my-gotion) — A local-first Notion clone: block documents + database views, plain JSON files as the only data source, WebDAV / GitHub incremental sync. Go + mygo + React + TipTap. 🍎 🪟 🐧 · MIT
 - [yangflow/oriel](https://github.com/yangflow/oriel) — Personal mixed-timeline reader for RSS and RSSHub, in pure Go with native UI (MyGo). Desktop app and headless server in one program. 🍎 🪟 🐧 · MIT
 
+
+<a id="ai-agents-llm-clients"></a>
 
 ## 🤖 AI · Agents · LLM Clients
 
@@ -142,6 +110,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [skeleton1231/zcode-my-go](https://github.com/skeleton1231/zcode-my-go) — Zgo — open-source desktop coding agent in pure Go (mygo native UI · ZCode-translated runtime · multi-provider) 🪟 🐧 · MIT
 
 
+<a id="developer-tools"></a>
+
 ## 🛠 Developer Tools
 
 - [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — An SSH client with FinalShell's layout: server stats, vertical session tabs you can drag to reorder, terminal and remote files in one native window, the Ghostty terminal engine (libghostty-vt) and passwords in the system keychain. No Java runtime. 🍎 🪟 🐧 `348★` · PolyForm Noncommercial
@@ -180,6 +150,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [gantrol/YouRun](https://github.com/gantrol/YouRun) — Manage local project commands from a desktop app or CLI. Built with Go, MyGo and React. 🍎 🪟 🕸 · Apache-2.0 [Website](https://apps.microsoft.com/store/detail/9MWXXGC8H67D?cid=DevShareMCLPCS)
 
 
+<a id="network-proxy-remote"></a>
+
 ## 🌐 Network · Proxy · Remote
 
 - [AstraFoundry/KumoApp](https://github.com/AstraFoundry/KumoApp) — A calm, native macOS client for the Mihomo proxy core, built with SwiftUI and a shared agent-friendly CLI. 🍎 🕸 `295★` · AGPL-3.0 [Website](https://usekumo.app)
@@ -201,6 +173,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [jnnbimo/RayDock](https://github.com/jnnbimo/RayDock) — A Windows Xray client in Go + MyGo: native glass UI, TUN, proxy chains and dedicated ports. 🪟 · MIT
 - [logdns/Win-XinAi-De-Tools](https://github.com/logdns/Win-XinAi-De-Tools) — A native Windows network toolbox: firewall, network config, SMB, WSL and a temporary HTTP server; bilingual, light/dark themes. 🪟 · MIT
 
+
+<a id="storage-files-sync"></a>
 
 ## 🗂 Storage · Files · Sync
 
@@ -230,6 +204,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [mcxen/WinExplorer](https://github.com/mcxen/WinExplorer) — A pure-native file manager visually aligned with the Windows 11 Explorer; icons and thumbnails drawn on the GPU by Go. 🍎 🪟 🐧
 
 
+<a id="media-players-download"></a>
+
 ## 🎵 Media · Players · Download
 
 - [elianiva/meiro](https://github.com/elianiva/meiro) — A lightweight desktop player for YouTube Music with a native interface instead of a browser one — about 100 MB of memory, playing without loading the YouTube Music web page, with Last.fm scrobbling, synced lyrics and colors that match each song. 🍎 🪟 🐧 `268★` · GPL-3.0
@@ -257,6 +233,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [Alpenl/wallpaper](https://github.com/Alpenl/wallpaper) — Cross-platform live wallpaper MVP: native transcoding and per-app rules on macOS; Windows/Linux take a compatibility route. 🍎 🪟 🐧
 - [xlanstar/yt-music-player](https://github.com/xlanstar/yt-music-player) — A lightweight YouTube Music desktop player for macOS, Linux and Windows: native GPU UI in pure Go, background playback, and terminal control with ytm. 🍎 🪟 🐧 · MIT
 
+
+<a id="productivity-menu-bar-launchers"></a>
 
 ## ⚡ Productivity · Menu Bar · Launchers
 
@@ -288,6 +266,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [m3hu1/tuck](https://github.com/m3hu1/tuck) — Personal todos and markdown notes in a tiny 3.8 MB package. Native macOS menu bar app: fast, light on resources, built with MyGo. 🍎
 
 
+<a id="system-monitoring-hardware"></a>
+
 ## 📊 System · Monitoring · Hardware
 
 - [Binaryify/MonitorBar](https://github.com/Binaryify/MonitorBar) — Monitor management from the macOS menu bar / Windows tray: switches inputs and adjusts volume over the Xiaomi HyperOS LAN API, no DDC/CI needed. 🍎 🪟 `162★` · MIT
@@ -305,6 +285,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [17130239-coder/Pulse](https://github.com/17130239-coder/Pulse) — ⚡ Pulse — Native macOS System & Hardware Activity Monitor in Pure Go (via MyGo framework with GPU Metal rendering) 🍎
 - [lesenelir/stock-float-mygo-native](https://github.com/lesenelir/stock-float-mygo-native) — A tiny always-on-top macOS panel for live stock prices, in pure Go with MyGo native UI (no webview) 🍎 · MIT
 
+
+<a id="games-fun"></a>
 
 ## 🎮 Games · Fun
 
@@ -345,7 +327,31 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [Cyenoch/mygoui](https://github.com/Cyenoch/mygoui) — Native Go UI components for MyGo with a shadcn-inspired style. 🍎 🪟 🐧 · MIT
 - [ydongy/template-mygo-app](https://github.com/ydongy/template-mygo-app) — A pure-Go native desktop app template with initialization, localization, tests and packaging. 🍎 🪟 🐧 · MIT
 
+## Getting Started
+
+MyGo is a pure-Go desktop framework by [egoist](https://github.com/egoist/mygo), with both GPU-drawn native UI and system WebView support. It packages apps for macOS, Windows and Linux.
+
+A MyGo app with a web frontend (requires Go 1.27.3+ and Bun):
+
+```sh
+bunx mygo-cli init my-app      # or: npx mygo-cli init my-app
+cd my-app
+bun run dev
+```
+
+A pure-Go native-UI app needs only Go:
+
+```sh
+go run github.com/egoist/mygo/cmd/mygo@latest init -template native my-app
+cd my-app
+go tool mygo dev
+```
+
+Full docs at [egoist/mygo/docs](https://github.com/egoist/mygo/blob/main/docs/README.md); website [mygo.egoist.dev](https://mygo.egoist.dev).
+
 ## Legend
+
+_The 2026-10-26 collection verified 226 open-source entries against `github.com/egoist/mygo` in `go.mod`; later additions may use MyGo forks. The closed-source app is documented from its official site._
 
 | Mark | Meaning |
 | --- | --- |
@@ -360,7 +366,7 @@ Platform marks come from recent Release asset names and README statements (offic
 
 ## Contributing
 
-- New entries must actually depend on `github.com/egoist/mygo` in `go.mod` (or reference `github.com/egoist/mygo/cmd/mygo` as a `tool`); forks and mirrors are not listed separately.
+- New apps must depend on MyGo or a MyGo framework fork in `go.mod` (including a `tool` reference to the CLI). Forks and mirrors of listed apps are not listed separately.
 - Closed-source apps are limited to the framework author's or officially endorsed projects, with their official site noted.
 - One-line descriptions should say *what it is* — ideally with a well-known tool to compare against — not a list of technologies.
 - Fill platform marks from Releases assets or official README statements; single-platform apps are welcome too.
