@@ -4,7 +4,7 @@
 
 **发现基于 [MyGo](https://github.com/egoist/mygo) 开发的桌面应用与生态工具。**
 
-235 个项目 · 215 个桌面应用 · 20 个组件库与模板
+236 个项目 · 216 个桌面应用 · 20 个组件库与模板
 
 [English](README.md) · 简体中文
 
@@ -32,9 +32,10 @@
 
 ## 作者的闭源应用
 
-> 框架作者自己的闭源免费应用，同样用 MyGo 写成；信息来自官网，无法用 go.mod 核验。
+> 框架作者自己的闭源应用；信息来自官网，无法用 go.mod 核验依赖。
 
 - [Pulse](https://pulse.egoist.dev/) — [@egoist](https://github.com/egoist)（闭源 · 免费 · Apple Silicon Mac）。「你的电脑正在做什么，一窗看尽」：CPU 逐核负载、内存压力、GPU 引擎、磁盘与网络流量、电池与温度，每个进程带图标、可查父子关系与历史，菜单栏速览各项指标。官网注明 Built with MyGo，纯 GPU 自绘、无 WebView。 🍎 🪟 🐧
+- [Downbit](https://downbit.app/) — 下载网页视频与音频的 macOS 原生应用和命令行工具：查看可用格式、通过内置浏览器捕获网页媒体、断点续传并搜索下载资料库。 🍎
 
 ## 桌面应用
 
@@ -351,7 +352,7 @@ go tool mygo dev
 
 ## 图例
 
-_2026-10-26 抓取的 226 个开源条目已核验 `go.mod` 依赖 `github.com/egoist/mygo`；后续收录的项目可能使用 MyGo 分支。闭源应用信息取自官网。_
+_2026-10-26 抓取的 226 个开源条目已核验 `go.mod` 依赖 `github.com/egoist/mygo`；后续收录的项目可能使用 MyGo 分支。闭源应用信息取自各自官网。_
 
 | 标记 | 含义 |
 | --- | --- |

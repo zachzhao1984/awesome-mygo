@@ -4,7 +4,7 @@
 
 **Discover desktop apps and tools built with [MyGo](https://github.com/egoist/mygo).**
 
-235 projects · 215 desktop apps · 20 libraries & templates
+236 projects · 216 desktop apps · 20 libraries & templates
 
 English · [简体中文](README-ZH.md)
 
@@ -32,9 +32,10 @@ English · [简体中文](README-ZH.md)
 
 ## Closed-source Apps by the Author
 
-> A closed-source freeware app by the framework author, also written with MyGo. Information from its official site; not verifiable via `go.mod`.
+> Closed-source apps by the framework author. Details come from their official sites; dependencies cannot be verified via `go.mod`.
 
 - [Pulse](https://pulse.egoist.dev/) — [@egoist](https://github.com/egoist)（closed-source · free · Apple Silicon Mac）。"Everything your computer is doing, in one calm window": per-core CPU, memory pressure, GPU engines, disk and network traffic, battery and temperatures; every process with its icon, parent/children and history; menu-bar glance items. The site states "Built with MyGo" — GPU-drawn, no web view. 🍎 🪟 🐧
+- [Downbit](https://downbit.app/) — A native macOS app and CLI for downloading web video and audio: inspect available formats, capture media from pages in its built-in browser, resume downloads and search your library. 🍎
 
 ## Desktop Apps
 
@@ -351,7 +352,7 @@ Full docs at [egoist/mygo/docs](https://github.com/egoist/mygo/blob/main/docs/RE
 
 ## Legend
 
-_The 2026-10-26 collection verified 226 open-source entries against `github.com/egoist/mygo` in `go.mod`; later additions may use MyGo forks. The closed-source app is documented from its official site._
+_The 2026-10-26 collection verified 226 open-source entries against `github.com/egoist/mygo` in `go.mod`; later additions may use MyGo forks. Closed-source apps are documented from their official sites._
 
 | Mark | Meaning |
 | --- | --- |
