@@ -1,7 +1,7 @@
 {
  "fetched": "2026-11-05",
  "framework": "egoist/mygo",
- "count": 233,
+ "count": 264,
  "apps": [
   {
    "repo": "aouyitanaka/Fsearch-Mygo-GUI",
@@ -997,18 +997,21 @@
    "pushed": "2026-10-19"
   },
   {
-   "repo": "henryyu333/shelf",
+   "repo": "henryyu333/rakko",
    "category": "prod",
-   "description": "A native macOS app built entirely in Go with the MyGo framework",
-   "stars": 51,
-   "license": "MIT",
-   "homepage": "",
+   "description": "A top-edge productivity shelf with clipboard history, drag-and-drop file staging, search and quick tools. Formerly Shelf.",
+   "stars": 178,
+   "license": "Apache-2.0",
+   "homepage": "https://rakko-yu.pages.dev",
    "platforms": [
-    "macOS"
+    "macOS",
+    "Windows"
    ],
-   "platform_evidence": "manual",
-   "ui_mode": [],
-   "pushed": "2026-10-24"
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
   },
   {
    "repo": "HycJack/mygo-agent",
@@ -3812,6 +3815,542 @@
     "native"
    ],
    "pushed": "2026-11-06"
+  },
+  {
+   "repo": "egoist/lorca",
+   "category": "author-app",
+   "description": "An end-to-end encrypted chat workspace for personal AI agents, with paired devices and a native desktop client.",
+   "stars": 394,
+   "license": "GPL-3.0",
+   "homepage": "https://lorca.app",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "alfredxw/denova",
+   "category": "editor",
+   "description": "An AI writing workbench for novels and role-playing, with project files, a reference library and multiple agent runtimes.",
+   "stars": 1077,
+   "license": "Apache-2.0",
+   "homepage": "https://alfredxw.github.io/denova/",
+   "platforms": [
+    "macOS",
+    "Windows"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "web"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "Licoy/huncrow",
+   "category": "editor",
+   "description": "A lightweight native code editor with LSP, a Git graph, Markdown preview and an integrated terminal.",
+   "stars": 152,
+   "license": "AGPL-3.0",
+   "homepage": "https://huncrow.com",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "helloxz/zpad",
+   "category": "editor",
+   "description": "A lightweight native plain-text editor for distraction-free editing.",
+   "stars": 140,
+   "license": "AGPL-3.0",
+   "homepage": "https://zpad.xphub.dev",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-02"
+  },
+  {
+   "repo": "looplj/axonhub",
+   "category": "ai",
+   "description": "AxonHub Desktop packages an LLM gateway with a native dashboard for provider routing, failover, tracing and cost tracking.",
+   "stars": 5514,
+   "license": "Apache-2.0",
+   "homepage": "https://axonhub.reveric.app",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "sgl-project/sglang-omni",
+   "category": "ai",
+   "description": "SGLang Omni Voxt is an Apple Silicon voice-input app with on-device dictation, translation and rewriting. Stars are for the parent repository.",
+   "stars": 2006,
+   "license": "Apache-2.0",
+   "homepage": "https://voxt.actnow.dev",
+   "platforms": [
+    "macOS"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "Calcium-Ion/AstrLink",
+   "category": "ai",
+   "description": "A local AI gateway that connects coding agents to multiple providers and subscriptions, with request routing and optional privacy controls.",
+   "stars": 640,
+   "license": "Apache-2.0",
+   "homepage": "https://astrlink.com",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "web"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "earayu/Mingle",
+   "category": "ai",
+   "description": "A local desktop tool that brings the same AI agent and memory to chat apps such as WeChat, Feishu and Discord.",
+   "stars": 215,
+   "license": "MIT",
+   "homepage": "https://mingle.build/",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "Bronya0/ally-agent",
+   "category": "ai",
+   "description": "A desktop AI coding assistant that reads and edits local project files, searches workspaces and manages tasks.",
+   "stars": 154,
+   "license": "GPL-3.0",
+   "homepage": "https://bronya0.github.io/ally-agent/",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "wey-gu/ducter",
+   "category": "ai",
+   "description": "A personal AI workspace that hands tasks to agents on your own computers and surfaces their results for review. Early preview.",
+   "stars": 113,
+   "license": "Apache-2.0",
+   "homepage": "https://ducter.ai",
+   "platforms": [
+    "macOS"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "Licoy/sshyard",
+   "category": "dev",
+   "description": "A native SSH and SFTP workspace with remote terminals, file management and AI assistance.",
+   "stars": 373,
+   "license": "AGPL-3.0",
+   "homepage": "https://sshyard.com",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "antgroup/hugescm",
+   "category": "dev",
+   "description": "Crane is HugeSCM’s experimental desktop client for browsing repositories and reviewing changes. Build from source.",
+   "stars": 132,
+   "license": "Apache-2.0",
+   "homepage": "",
+   "platforms": [],
+   "platform_evidence": "none",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "wibus-wee/see",
+   "category": "dev",
+   "description": "A native source-code reader with a file tree, symbol navigation, diffs, search and a terminal.",
+   "stars": 130,
+   "license": null,
+   "homepage": "https://see.wibus.ren/",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "bent2685/transok",
+   "category": "file",
+   "description": "A desktop tool for transferring files between devices on a local network.",
+   "stars": 652,
+   "license": "MIT",
+   "homepage": "",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-11-15"
+  },
+  {
+   "repo": "OUBIGFA/WinTab",
+   "category": "file",
+   "description": "A Windows 11 utility that merges File Explorer windows into tabs, with a MyGo settings UI on x64 and ARM64.",
+   "stars": 129,
+   "license": "MIT",
+   "homepage": "",
+   "platforms": [
+    "Windows"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-02"
+  },
+  {
+   "repo": "margbug01/MyDouyin",
+   "category": "media",
+   "description": "A third-party desktop client for Douyin and Hongguo short dramas, with native playback, comments and bullet chat.",
+   "stars": 1111,
+   "license": "Apache-2.0",
+   "homepage": "https://mydouyin.pages.dev/",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "ACAne0320/Tomoru",
+   "category": "media",
+   "description": "Live bilingual subtitles for system audio, with on-device or cloud transcription and translation.",
+   "stars": 569,
+   "license": "GPL-3.0",
+   "homepage": "https://tomoru.acane.dev",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "jiayuxuan123/YunGet",
+   "category": "media",
+   "description": "The Windows edition of a cloud-drive download manager that resolves shared links and queues downloads across providers.",
+   "stars": 522,
+   "license": "AGPL-3.0",
+   "homepage": "https://jiayuxuan123.github.io/YunGet/",
+   "platforms": [
+    "Windows"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "djyde/dalibre",
+   "category": "media",
+   "description": "A lightweight desktop e-book manager that reads and writes existing Calibre libraries.",
+   "stars": 436,
+   "license": "GPL-3.0",
+   "homepage": "https://dalibre.randynamic.org",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "arixbit/xiaomu-desktop",
+   "category": "media",
+   "description": "Xiaomu is a native video player for local files, Emby and Jellyfin libraries and user-supplied IPTV sources.",
+   "stars": 101,
+   "license": "MIT",
+   "homepage": "https://arixbit.github.io/xiaomu-desktop/",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "UniClipboard/UniClipboard",
+   "category": "prod",
+   "description": "Unic, formerly UniClipboard, syncs clipboard history directly between your devices with end-to-end encryption.",
+   "stars": 2126,
+   "license": "AGPL-3.0",
+   "homepage": "https://uniclipboard.app",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "readme",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "zhu1090093659/dsh-trading",
+   "category": "prod",
+   "description": "A market research and trading terminal with charts, strategy backtesting and DeepSeek Harness agents. A MyGo desktop build is available.",
+   "stars": 383,
+   "license": "PolyForm Noncommercial",
+   "homepage": "https://dsh-trading.win",
+   "platforms": [
+    "macOS",
+    "Windows"
+   ],
+   "platform_evidence": "readme",
+   "ui_mode": [
+    "web"
+   ],
+   "pushed": "2026-12-02"
+  },
+  {
+   "repo": "margbug01/OpenBar",
+   "category": "prod",
+   "description": "A native TradingView alternative for market charting, with Pine Script indicators, price alerts and bar replay.",
+   "stars": 107,
+   "license": "MIT",
+   "homepage": "https://margbug01.github.io/OpenBar/",
+   "platforms": [
+    "macOS",
+    "Windows"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "sinhong2011/mypack",
+   "category": "prod",
+   "description": "A native builder that packages websites or local HTML projects as standalone desktop apps.",
+   "stars": 105,
+   "license": "Apache-2.0",
+   "homepage": "https://mypack.pages.dev",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "creamlike1024/EasyLPAC",
+   "category": "sys",
+   "description": "A graphical tool for downloading, enabling and managing eSIM profiles on removable eUICCs.",
+   "stars": 816,
+   "license": "MIT",
+   "homepage": "",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-02"
+  },
+  {
+   "repo": "OUBIGFA/WinTray",
+   "category": "sys",
+   "description": "A Windows tray utility for launching apps minimized or in the background at sign-in.",
+   "stars": 103,
+   "license": "MIT",
+   "homepage": "",
+   "platforms": [
+    "Windows"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-02"
+  },
+  {
+   "repo": "Souma-Sumire/FFXIVChnTextPatch-Souma",
+   "category": "fun",
+   "description": "A graphical patcher for applying Simplified Chinese text and font customizations to Final Fantasy XIV.",
+   "stars": 424,
+   "license": "GPL-3.0",
+   "homepage": "",
+   "platforms": [
+    "macOS",
+    "Windows"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "Saramanda9988/LunaBox",
+   "category": "fun",
+   "description": "A visual novel and game library manager with a launcher, playtime tracking and save backups.",
+   "stars": 406,
+   "license": "AGPL-3.0",
+   "homepage": "https://box.lunarain.top",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "release",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "didi/dimina",
+   "category": "kit",
+   "description": "Dimina Desktop is a MyGo and system WebView host for running Dimina mini programs in standalone windows.",
+   "stars": 979,
+   "license": "Apache-2.0",
+   "homepage": "https://didi.github.io/dimina/",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "readme",
+   "ui_mode": [
+    "web"
+   ],
+   "pushed": "2026-12-04"
+  },
+  {
+   "repo": "sailry/sailry-harness",
+   "category": "kit",
+   "description": "An AI agent runtime with a Go SDK for building native MyGo desktop apps with sessions, tools and approval controls.",
+   "stars": 571,
+   "license": "Apache-2.0",
+   "homepage": "http://sailry.dev/",
+   "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+   ],
+   "platform_evidence": "readme",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-12-03"
+  },
+  {
+   "repo": "lobehub/lobe-mygo",
+   "category": "kit",
+   "description": "The Lobe UI design system for MyGo, with native Go components and a component gallery.",
+   "stars": 280,
+   "license": "MIT",
+   "homepage": "https://mygo.lobehub.com",
+   "platforms": [],
+   "platform_evidence": "none",
+   "ui_mode": [
+    "native"
+   ],
+   "pushed": "2026-11-16"
   }
  ],
  "closed_source": [

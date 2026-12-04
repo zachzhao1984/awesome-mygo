@@ -4,7 +4,7 @@
 
 **Discover desktop apps and tools built with [MyGo](https://github.com/egoist/mygo).**
 
-251 projects · 231 desktop apps · 20 libraries & templates
+282 projects · 259 desktop apps · 23 libraries & templates
 
 English · [简体中文](README-ZH.md)
 
@@ -28,6 +28,7 @@ English · [简体中文](README-ZH.md)
 - [egoist/gorex](https://github.com/egoist/gorex) — Rex terminal clone in MyGo native UI 🍎 🪟 🐧 `143★`
 - [egoist/godiff](https://github.com/egoist/godiff) — Fast native diff viewer 🍎 🪟 🐧 `123★`
 - [egoist/mygo-music](https://github.com/egoist/mygo-music) — A native music player you extend with plugins: local files (MP3 / FLAC / Ogg / WAV / m4a) with tags, covers and lyrics out of the box; playlists, search, albums and artists; a notch player, tray, media keys, audio cache and loudness normalization; on-device podcast captions via sherpa-onnx; plugins add their own accounts, catalogs, stations, comments and pages, with nothing to build. 🍎 🪟 🐧 `1020★` · AGPL-3.0 [Website](https://music.egoist.dev/)
+- [egoist/lorca](https://github.com/egoist/lorca) — An end-to-end encrypted chat workspace for personal AI agents, with paired devices and a native desktop client. 🍎 🪟 🐧 `394★` · GPL-3.0 [Website](https://lorca.app)
 - [egoist/2048](https://github.com/egoist/2048) — 2048 game in MyGo native! ❓ [Website](https://2048.egoist.dev)
 
 ## Closed-source Apps by the Author
@@ -45,12 +46,15 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## ✍️ Editors · Notes · Writing
 
+- [alfredxw/denova](https://github.com/alfredxw/denova) — An AI writing workbench for novels and role-playing, with project files, a reference library and multiple agent runtimes. 🍎 🪟 🕸 `1077★` · Apache-2.0 [Website](https://alfredxw.github.io/denova/)
 - [ox0pine/mojian](https://github.com/ox0pine/mojian) — A native plain-text editor with split panes, persistent terminals, Git diffs and SSH projects. 🍎 🪟 🐧
 
 - [Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD) — An Arc-inspired native Markdown editor with local spaces and split views. 🍎 🪟 🐧 · MIT
 
 - [sorrycc/Mayoi](https://github.com/sorrycc/Mayoi) — A small, fast code editor written in Go, with a native GPU-drawn UI (no webview, no Electron) 🍎 🪟 🐧 `256★` · MIT
+- [Licoy/huncrow](https://github.com/Licoy/huncrow) — A lightweight native code editor with LSP, a Git graph, Markdown preview and an integrated terminal. 🍎 🪟 🐧 `152★` · AGPL-3.0 [Website](https://huncrow.com)
 - [mu-zi-lee/Tangentry](https://github.com/mu-zi-lee/Tangentry) — Follow your curiosity — a local-first, multi-platform content aggregation, reading and notes app. 🍎 🪟 `146★` · MIT
+- [helloxz/zpad](https://github.com/helloxz/zpad) — A lightweight native plain-text editor for distraction-free editing. 🍎 🪟 🐧 `140★` · AGPL-3.0 [Website](https://zpad.xphub.dev)
 - [caelyreth/incipit](https://github.com/caelyreth/incipit) — A local-first native writing workspace built with Evil MyGo: Markdown, TeX / Typst math, full-text search, SQLite notebooks, automatic backups and Markdown / PDF export. Early alpha. 🍎 🪟 🐧 `2★` · AGPL-3.0
 - [godwit-email/godwit](https://github.com/godwit-email/godwit) — Open-source, hackable AI email client 🍎 🪟 🐧 · Apache-2.0 [Website](https://godwit.email)
 - [oneo-me/locus](https://github.com/oneo-me/locus) — A local-first Markdown notebook for macOS. Notes stay ordinary files you can edit anywhere, with HTML canvases, read-only MCP for Agents, and a built-in terminal. 🍎 🪟 🐧 🕸 · MIT [Website](https://oneo-me.github.io/locus/)
@@ -70,12 +74,18 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 🤖 AI · Agents · LLM Clients
 
+- [looplj/axonhub](https://github.com/looplj/axonhub) — AxonHub Desktop packages an LLM gateway with a native dashboard for provider routing, failover, tracing and cost tracking. 🍎 🪟 🐧 `5514★` · Apache-2.0 [Website](https://axonhub.reveric.app)
+- [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni/tree/main/Voxt) — SGLang Omni Voxt is an Apple Silicon voice-input app with on-device dictation, translation and rewriting. Stars are for the parent repository. 🍎 `2006★` · Apache-2.0 [Website](https://voxt.actnow.dev)
+- [Calcium-Ion/AstrLink](https://github.com/Calcium-Ion/AstrLink) — A local AI gateway that connects coding agents to multiple providers and subscriptions, with request routing and optional privacy controls. 🍎 🪟 🐧 🕸 `640★` · Apache-2.0 [Website](https://astrlink.com)
 - [hehehai/VoxtMini](https://github.com/hehehai/VoxtMini) — Local-model voice input for macOS, with transcription, translation and rewriting. 🍎
 
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) — Let AI agents operate iPhone or Android devices via MCP, with human oversight. 🍎 🪟 🐧 · Apache-2.0
 
 - [nexmoe/DayBee](https://github.com/nexmoe/DayBee) — Desktop microphone recorder with real-time, on-device transcription, automatic audio segmentation, voice activity detection, and an MCP server for searching saved transcripts. 🍎 🪟 🕸 `426★` [Website](https://daybee.co)
 - [Licoy/Quosparr](https://github.com/Licoy/Quosparr) — A menu-bar/tray app tracking Codex, Claude Code and Grok quotas, resets, API-equivalent cost and local sessions, with multi-account and relay switching. 🍎 🪟 🐧 `300★` · AGPL-3.0 [Website](https://quosparr.com)
+- [earayu/Mingle](https://github.com/earayu/Mingle) — A local desktop tool that brings the same AI agent and memory to chat apps such as WeChat, Feishu and Discord. 🍎 🪟 🐧 `215★` · MIT [Website](https://mingle.build/)
+- [Bronya0/ally-agent](https://github.com/Bronya0/ally-agent) — A desktop AI coding assistant that reads and edits local project files, searches workspaces and manages tasks. 🍎 🪟 🐧 `154★` · GPL-3.0 [Website](https://bronya0.github.io/ally-agent/)
+- [wey-gu/ducter](https://github.com/wey-gu/ducter) — A personal AI workspace that hands tasks to agents on your own computers and surfaces their results for review. Early preview. 🍎 `113★` · Apache-2.0 [Website](https://ducter.ai)
 - [AstraFoundry/Arion](https://github.com/AstraFoundry/Arion) — Local-first voice dictation and Pinyin input method: hold-to-talk (right ⌥ on macOS, right Alt on Windows) to speak Mandarin, English or mixed technical terms in any focused editor, with recognition, full-Pinyin typing, correction learning and contextual polishing all on-device; Qwen3-ASR 1.7B runs locally (MLX on macOS, speech.cpp on Windows), with optional two-stage polishing that adapts wording to the visible app and cursor context; ships native system IME hosts (ArionInput.app / ArionTSF.dll), lives in the menu bar, keeps partial drafts in its floating pill until release, plus zero-knowledge sync and signed updates. 🍎 🪟 `51★` · AGPL-3.0 [Website](https://arion.astrafoundry.si)
 - [hehehai/AudioSmith](https://github.com/hehehai/AudioSmith) — Speech, voices, stories, audiobooks, dubbing and transcription, made on your Mac. Free and open source. 🍎 `47★` · AGPL-3.0 [Website](https://actnow.dev/audiosmith)
 - [lbr77/lody-mygo](https://github.com/lbr77/lody-mygo) — A native desktop client for Lody, drawn on the GPU by MyGo's `ui` package with no web view: browser device-flow sign-in with Keychain-stored sessions; sessions grouped by machine and project with working/waiting/unread marks, pins, archive and forks; streaming Markdown with code highlighting, math and Mermaid; tool calls, thoughts, plans, diffs and subagents; `@` mentions, `$` skills and `/` shortcuts; scheduled tasks; plus a terminal, file explorer and Git worktrees from the local Lody daemon; a local-only mode and English/Simplified Chinese UI. 🍎 · AGPL-3.0
@@ -123,11 +133,14 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 🛠 Developer Tools
 
+- [Licoy/sshyard](https://github.com/Licoy/sshyard) — A native SSH and SFTP workspace with remote terminals, file management and AI assistance. 🍎 🪟 🐧 `373★` · AGPL-3.0 [Website](https://sshyard.com)
 - [smallnest/hyla](https://github.com/smallnest/hyla) — A terminal for coding agents with persistent sessions and pane status indicators. 🍎 🪟 🐧
 
 - [FleetingEcho/TanGit](https://github.com/FleetingEcho/TanGit) — A native Git desktop app powered by the Lazygit engine, with diffs, commit graph and editor. 🍎 🪟 🐧
 
 - [TooonyChen/finallyshell](https://github.com/TooonyChen/finallyshell) — An SSH client with FinalShell's layout: server stats, vertical session tabs you can drag to reorder, terminal and remote files in one native window, the Ghostty terminal engine (libghostty-vt) and passwords in the system keychain. No Java runtime. 🍎 🪟 🐧 `348★` · PolyForm Noncommercial
+- [antgroup/hugescm](https://github.com/antgroup/hugescm/tree/master/cmd/crane) — Crane is HugeSCM’s experimental desktop client for browsing repositories and reviewing changes. Build from source. ❓ `132★` · Apache-2.0
+- [wibus-wee/see](https://github.com/wibus-wee/see) — A native source-code reader with a file tree, symbol navigation, diffs, search and a terminal. 🍎 🪟 🐧 `130★` [Website](https://see.wibus.ren/)
 - [hyoban/peek](https://github.com/hyoban/peek) — A native Git diff viewer: a Changes mode stacking diffs with the history, and a Files mode reading any file as the commit has it; changed files grouped into code, tests, docs and generated files and marked viewed, syntax-highlighted diffs in unified or side-by-side layout, step-through of every change, copy line references or GitHub links, comment from the gutter and copy the comments as an agent prompt, with Codex review findings shown under the lines they concern; several repositories in one window, plus branch switching and PR checkout via the GitHub CLI. 🍎 `55★` · MIT
 - [Binaryify/MyGit](https://github.com/Binaryify/MyGit) — Check your agent's changes, fast. A light, native git client for macOS, Windows and Linux, built with MyGo. 🍎 🪟 🐧 · MIT [Website](https://binaryify.com/mygit/)
 - [younland/apigo](https://github.com/younland/apigo) — A Hoppscotch-shaped API debugger: no frontend toolchain, no WebView — the UI and logic are all Go, one file, fully offline. 🍎 🪟 🐧 · MIT
@@ -195,6 +208,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 🗂 Storage · Files · Sync
 
+- [bent2685/transok](https://github.com/bent2685/transok) — A desktop tool for transferring files between devices on a local network. 🍎 🪟 🐧 `652★` · MIT
+- [OUBIGFA/WinTab](https://github.com/OUBIGFA/WinTab) — A Windows 11 utility that merges File Explorer windows into tabs, with a MyGo settings UI on x64 and ARM64. 🪟 `129★` · MIT
 - [pteich/us3ui](https://github.com/pteich/us3ui) — 🗂️ Universal Cross-Platform native s3 Object Storage GUI and FileManager 🍎 🪟 🐧 `36★` · MIT [Website](https://us3ui.pteich.de)
 - [DejavuMoe/Pail](https://github.com/DejavuMoe/Pail) — Cross-platform desktop manager for S3-compatible object storage: Amazon S3, MinIO, Cloudflare R2, VersityGW, Wasabi and other services that speak the S3 API. 🍎 🪟 🐧 `30★` · MIT [Website](https://pail.download)
 - [Nigh/ReSoBackup](https://github.com/Nigh/ReSoBackup) — Reed-Solomon erasure-coding backup with AES-256 encryption, in both GUI and CLI. 🍎 🪟 🐧 · LGPL-2.1
@@ -225,6 +240,10 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 🎵 Media · Players · Download
 
+- [margbug01/MyDouyin](https://github.com/margbug01/MyDouyin) — A third-party desktop client for Douyin and Hongguo short dramas, with native playback, comments and bullet chat. 🍎 🪟 🐧 `1111★` · Apache-2.0 [Website](https://mydouyin.pages.dev/)
+- [ACAne0320/Tomoru](https://github.com/ACAne0320/Tomoru) — Live bilingual subtitles for system audio, with on-device or cloud transcription and translation. 🍎 🪟 🐧 `569★` · GPL-3.0 [Website](https://tomoru.acane.dev)
+- [jiayuxuan123/YunGet](https://github.com/jiayuxuan123/YunGet) — The Windows edition of a cloud-drive download manager that resolves shared links and queues downloads across providers. 🪟 `522★` · AGPL-3.0 [Website](https://jiayuxuan123.github.io/YunGet/)
+- [djyde/dalibre](https://github.com/djyde/dalibre) — A lightweight desktop e-book manager that reads and writes existing Calibre libraries. 🍎 🪟 🐧 `436★` · GPL-3.0 [Website](https://dalibre.randynamic.org)
 - [he-music/HE-Music](https://github.com/he-music/HE-Music) — A music player with local libraries, desktop lyrics and tag editing. 🍎 🪟 🐧 🕸
 
 - [vicnoah/mygo-cloudmusic](https://github.com/vicnoah/mygo-cloudmusic) — A desktop client for private music libraries including Navidrome and Jellyfin. 🍎 🪟 🐧
@@ -233,6 +252,7 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 - [elianiva/meiro](https://github.com/elianiva/meiro) — A lightweight desktop player for YouTube Music with a native interface instead of a browser one — about 100 MB of memory, playing without loading the YouTube Music web page, with Last.fm scrobbling, synced lyrics and colors that match each song. 🍎 🪟 🐧 `268★` · GPL-3.0
 - [fzn0x/mixmusic](https://github.com/fzn0x/mixmusic) — MixMusic: Spotify and YouTube Music in one player. Open-source desktop music player for macOS, Windows & Linux: one search, one queue, mixed playlists, synced lyrics, and equalizer with community them 🍎 🪟 🐧 `110★` · MIT [Website](https://fzn0x.github.io/mixmusic/)
+- [arixbit/xiaomu-desktop](https://github.com/arixbit/xiaomu-desktop) — Xiaomu is a native video player for local files, Emby and Jellyfin libraries and user-supplied IPTV sources. 🍎 🪟 🐧 `101★` · MIT [Website](https://arixbit.github.io/xiaomu-desktop/)
 - [vst93/bili-fm](https://github.com/vst93/bili-fm) — Listen to Bilibili as audio — a player or study tool built natively in Go + mygo for Windows, macOS and Linux. 🍎 🪟 🐧 `74★` · Apache-2.0
 - [missuo/motrix-mygo](https://github.com/missuo/motrix-mygo) — Motrix with a native Go UI on MyGo, driving the aria2 engine Motrix ships. No Electron, no webview. 🍎 🪟 `55★`
 - [j4ckxyz/Aurelia](https://github.com/j4ckxyz/Aurelia) — A fast, native music player for Jellyfin (macOS, Windows, Linux), built with MyGo 🍎 🪟 🐧 · MIT
@@ -261,11 +281,15 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## ⚡ Productivity · Menu Bar · Launchers
 
+- [UniClipboard/UniClipboard](https://github.com/UniClipboard/UniClipboard) — Unic, formerly UniClipboard, syncs clipboard history directly between your devices with end-to-end encryption. 🍎 🪟 🐧 `2126★` · AGPL-3.0 [Website](https://uniclipboard.app)
+- [zhu1090093659/dsh-trading](https://github.com/zhu1090093659/dsh-trading) — A market research and trading terminal with charts, strategy backtesting and DeepSeek Harness agents. A MyGo desktop build is available. 🍎 🪟 🕸 `383★` · PolyForm Noncommercial [Website](https://dsh-trading.win)
+- [henryyu333/rakko](https://github.com/henryyu333/rakko) — A top-edge productivity shelf with clipboard history, drag-and-drop file staging, search and quick tools. Formerly Shelf. 🍎 🪟 `178★` · Apache-2.0 [Website](https://rakko-yu.pages.dev)
+- [margbug01/OpenBar](https://github.com/margbug01/OpenBar) — A native TradingView alternative for market charting, with Pine Script indicators, price alerts and bar replay. 🍎 🪟 `107★` · MIT [Website](https://margbug01.github.io/OpenBar/)
+- [sinhong2011/mypack](https://github.com/sinhong2011/mypack) — A native builder that packages websites or local HTML projects as standalone desktop apps. 🍎 🪟 🐧 `105★` · Apache-2.0 [Website](https://mypack.pages.dev)
 - [doyuli/sotto](https://github.com/doyuli/sotto) — A Windows selection and screenshot translator with offline OCR. 🪟
 
 - [Heiamer/DotIsle](https://github.com/Heiamer/DotIsle) — A Windows desktop island for music controls, focus timers, tasks and notifications. 🪟
 
-- [henryyu333/shelf](https://github.com/henryyu333/shelf) — A native macOS app built entirely in Go with the MyGo framework 🍎 `51★` · MIT
 - [egoist/uma](https://github.com/egoist/uma) — A native menubar app for Umami.is 🍎 🪟 🐧 `41★`
 - [eziq1/golauncher](https://github.com/eziq1/golauncher) — A Raycast-style launcher for Windows and macOS, written in Go with the MyGo native UI toolkit 🍎 🪟 · MIT
 - [iwangjie/xiangzhuan](https://github.com/iwangjie/xiangzhuan) — A menu-bar break reminder: when time is up, a stick of incense burns fullscreen; when it burns out, back to work. 🍎 🪟 · MIT
@@ -297,11 +321,13 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 📊 System · Monitoring · Hardware
 
+- [creamlike1024/EasyLPAC](https://github.com/creamlike1024/EasyLPAC) — A graphical tool for downloading, enabling and managing eSIM profiles on removable eUICCs. 🍎 🪟 🐧 `816★` · MIT
 - [Bush2021/pitstop](https://github.com/Bush2021/pitstop) — Configure Chrome++ Next and manage portable Chrome installations on Windows. 🪟
 
 - [bitxeno/atvloadly](https://github.com/bitxeno/atvloadly) — Sideload IPA apps to Apple TV and refresh them automatically. 🍎 🪟 🕸 · AGPL-3.0
 
 - [Binaryify/MonitorBar](https://github.com/Binaryify/MonitorBar) — Monitor management from the macOS menu bar / Windows tray: switches inputs and adjusts volume over the Xiaomi HyperOS LAN API, no DDC/CI needed. 🍎 🪟 `162★` · MIT
+- [OUBIGFA/WinTray](https://github.com/OUBIGFA/WinTray) — A Windows tray utility for launching apps minimized or in the background at sign-in. 🪟 `103★` · MIT
 - [xbenduan/vitals](https://github.com/xbenduan/vitals) — A tiny macOS app that does exactly one thing well. 🍎
 - [oneo-me/neohm](https://github.com/oneo-me/neohm) — macOS menu bar app for controlling Home Assistant devices, with full air conditioner controls. Built in Go with MyGo and Onevra. 🍎 🪟 🐧 [Website](https://oneo-me.github.io/neohm/)
 - [qzz0518/Moniflip](https://github.com/qzz0518/Moniflip) — Flip a monitor to another computer over DDC/CI, from the macOS status bar / Windows tray. 🍎 🪟 · MIT
@@ -321,6 +347,8 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 
 ## 🎮 Games · Fun
 
+- [Souma-Sumire/FFXIVChnTextPatch-Souma](https://github.com/Souma-Sumire/FFXIVChnTextPatch-Souma) — A graphical patcher for applying Simplified Chinese text and font customizations to Final Fantasy XIV. 🍎 🪟 `424★` · GPL-3.0
+- [Saramanda9988/LunaBox](https://github.com/Saramanda9988/LunaBox) — A visual novel and game library manager with a launcher, playtime tracking and save backups. 🍎 🪟 🐧 `406★` · AGPL-3.0 [Website](https://box.lunarain.top)
 - [zrcoder/ndor](https://github.com/zrcoder/ndor) — Draw with codes, for kids and coders~ ❓ · MIT [Website](https://ndor.netlify.app)
 - [CBR0/calc](https://github.com/CBR0/calc) — A Windows 11-style desktop calculator written in pure Go and drawn natively 🪟 🐧 · MIT
 - [zhengchalei/LeagueAkari-MyGo](https://github.com/zhengchalei/LeagueAkari-MyGo) — A lightweight CN-server LoL match & draft helper ported from LeagueAkari; MyGo + WebView2, optimized memory, on-demand queries. 🪟 · MIT
@@ -333,11 +361,16 @@ Grouped by purpose; within a group, sorted by stars then name. Entries marked �
 - [BabyLy233/MyLock](https://github.com/BabyLy233/MyLock) — A mod manager for the game Deadlock, as a native Go + MyGo desktop app. 🍎 🪟 🐧 · MIT
 - [ch1y1z1/xiangqi_go](https://github.com/ch1y1z1/xiangqi_go) — Desktop Chinese-chess endgame explorer: local setup, branch study and offline Pikafish AI. 🍎 🪟 🐧 · GPL-3.0
 
+<a id="component-libraries-templates-framework-add-ons"></a>
+
 ## Component Libraries · Templates · Framework Add-ons
 
-> Not apps themselves: component libraries, theme packs and app templates built on MyGo — all pure-Go source packages.
+> Component libraries, themes, templates and runtimes for building with MyGo.
 
 - [egoist/mygo](https://github.com/egoist/mygo) — The MyGo framework itself: desktop apps in Go, mixing Go-drawn native UI and system WebView pages in one window; pure Go without cgo, one command ships macOS/Windows/Linux installers. 🍎 🪟 🐧 `2852★` · MIT [Website](https://mygo.egoist.dev)
+- [didi/dimina](https://github.com/didi/dimina) — Dimina Desktop is a MyGo and system WebView host for running Dimina mini programs in standalone windows. 🍎 🪟 🐧 🕸 `979★` · Apache-2.0 [Website](https://didi.github.io/dimina/)
+- [sailry/sailry-harness](https://github.com/sailry/sailry-harness) — An AI agent runtime with a Go SDK for building native MyGo desktop apps with sessions, tools and approval controls. 🍎 🪟 🐧 `571★` · Apache-2.0 [Website](http://sailry.dev/)
+- [lobehub/lobe-mygo](https://github.com/lobehub/lobe-mygo) — The Lobe UI design system for MyGo, with native Go components and a component gallery. ❓ `280★` · MIT [Website](https://mygo.lobehub.com)
 - [oneo-me/onevra](https://github.com/oneo-me/onevra) — Native desktop components on MyGo: themed controls, window shells, Lucide icons, plus chat, Markdown, code highlighting, charts and a command palette — with a standalone tri-platform packager. 🍎 🪟 🐧 `252★` · MIT [Website](https://oneo-me.github.io/onevra/)
 - [smallnest/uix](https://github.com/smallnest/uix) — A shadcn/ui-style component library for MyGo's native UI toolkit — import a component as a normal Go package. 🍎 🪟 🐧 · MIT
 - [ELY-Open-Source/CrychicUI](https://github.com/ELY-Open-Source/CrychicUI) — 1500 components for MyGo native UI in MyGo's own look, with motion and sound. 🍎 🪟 🐧 · MIT
